@@ -9,12 +9,37 @@
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
 | location_id     | integer   |                           |
-| workplace       | string    |                           |
+| workplace_id    | integer   | not null, indexed         |
+| education_id    | string    | not null, indexed         |
 | birth_date      | string    |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * add_index to `email`, `unique: true`
 * add_index to `session_token`, `unique: true`
+* add_index to `location_id`
+* add_index to `workplace_id`
+* add_index to `education_id`
+* `location_id` refers to `locations`
+* `workplace_id` refers to `workplaces`
+* `education_id` refers to `educations`
+
+## `workplaces`
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| name            | string    | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
+## `educations`
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| name            | string    | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 ## `locations`
 
