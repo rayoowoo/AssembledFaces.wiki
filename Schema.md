@@ -6,7 +6,9 @@
 | email           | string    | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| current_city    | string    |                           |
+| first_name      | string    | not null                  |
+| last_name       | string    | not null                  |
+| location_id     | integer   |                           |
 | workplace       | string    |                           |
 | birth_date      | string    |                           |
 | created_at      | datetime  | not null                  |
@@ -14,6 +16,14 @@
 * add_index to `email`, `unique: true`
 * add_index to `session_token`, `unique: true`
 
+## `locations`
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| name            | string    | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 ## `posts`
 
