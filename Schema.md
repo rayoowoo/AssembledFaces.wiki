@@ -14,6 +14,7 @@
 * add_index to `email`, `unique: true`
 * add_index to `session_token`, `unique: true`
 
+
 ## `posts`
 
 | column name     | data type | details                   |
@@ -27,7 +28,9 @@
 * `author_id` refers to `users`
 * `user_id` refers to `users`
 
+
 ## `comments`
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -40,7 +43,9 @@
 * `author_id` refers to `users`
 * `post_id` refers to `posts`
 
+
 ## `post_likes`
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -52,7 +57,9 @@
 * `post_liker_id` refers to `users`
 * post_id `refers` to `posts`
 
+
 ## `comment_likes`
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -64,7 +71,9 @@
 * `comment_liker_id` refers to `users`
 * `comment_id` refers to `posts`
 
+
 ## `friendships`
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
