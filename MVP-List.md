@@ -15,7 +15,7 @@ _(August 1, 2 days)_
 * Users have the ability to edit the content on their profile page, by updating their information in the database. 
 * Users are able to post text, photos/videos, or tag friends from the top of the profile page, that posts onto their profile directly (known as the timeline). 
 * Profiles have a bio aside listing some important details, such as current city and workplace. 
-* Profiles display some photos that the user has uploaded, and a link for all their photos. There should also be a way to upload photo albums here.  
+* Profiles display some photos that the user has uploaded, and a link for all their photos. There should also be a way to upload photo albums here (_implemented later_).  
 * Profiles display a list of recently added friends, and have a link for all their friends. 
 
 ### Friending 
@@ -23,14 +23,14 @@ _(August 3, 1 day)_
 * Users can establish a friendship with another user via a friend request, which the requested user must accept. 
 * Friended users can view one another's timelines, and also can tag one another in timeline posts. 
 * Users have the option of unfriending another user without the other user's permission.
-* Posts made by the friends appear on the user's new feed (implemented later).
+* Posts made by the friends appear on the user's new feed.
 * A whole page is dedicated to friend requests, both sent and received.
 
 ### Comments/posting on each others' timelines 
 _(August 4, 2 days)_
 * Users can post on a friend's timeline, but not a user who is not a friend. Users can post text or photos/videos.
 * Users can comment on posts on their own timelines, or on a friend's timelines. 
-* Users will be notified when a friend has commented on a post they made (implemented later).
+* Users will be notified when a friend has commented on a post they made.
 
 ### News Feed 
 _(August 6, 1 day)_
@@ -48,7 +48,7 @@ _(August 7, 1 day)_
 ### BONUS: Likes, Comments on a comment
 _(August 8, 1 day)_
 * Users can like any post made by the user or the user's friends. 
-* Users can comment on any comment made by the user or the user's friends. 
+* Users can comment on any comment made by the user or the user's friends.
 
 ### Production README 
 _(August 9, 0.5 days)_
