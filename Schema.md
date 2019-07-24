@@ -23,10 +23,12 @@
 | body            | text      | not null                  |
 | author_id       | integer   | not null, indexed         |
 | user_id         | integer   | not null, indexed         |
+| text            | boolean   | default: true             |
 * add_index to `author_id`
 * add_index to `user_id`
 * `author_id` refers to `users`
 * `user_id` refers to `users`
+* `text` refers to whether or not the post is of text (true)  or if it's photo/video (false). If it is not text, the body will contain a URL instead of a normal post body.
 
 
 ## `comments`
