@@ -8,10 +8,12 @@
 | session_token   | string    | not null, indexed, unique |
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
+| profile_pic_url | string    |                           |
+| cover_pic_url   | string    |                           |
 | location_id     | integer   | indexed                   |
 | workplace_id    | integer   | indexed                   |
 | education_id    | string    | indexed                   |
-| birth_date      | string    |                           |
+| birth_date      | datetime  |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * add_index to `email`, `unique: true`
