@@ -1,7 +1,7 @@
 This is the wiki for Facepages, a Facebook clone. 
 # Facepages Design Documents
 
-MVP List
+[MVP List](https://github.com/rayoowoo/facepages/wiki/MVP-List)
 
 Schema
 
