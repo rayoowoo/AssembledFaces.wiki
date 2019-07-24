@@ -9,4 +9,4 @@ This is the wiki for Facepages, a Facebook clone.
 
 [Front-end Routes and Components](https://github.com/rayoowoo/facepages/wiki/Front-end-Routes-and-Components)
 
-Back-end Routes
+[Back-end Routes](https://github.com/rayoowoo/facepages/wiki/Back-end-Routes)
