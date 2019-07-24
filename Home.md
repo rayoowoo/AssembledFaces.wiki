@@ -3,10 +3,10 @@ This is the wiki for Facepages, a Facebook clone.
 
 [MVP List](https://github.com/rayoowoo/facepages/wiki/MVP-List)
 
-Schema
+[Schema](https://github.com/rayoowoo/facepages/wiki/Schema)
 
-Sample State
+[Sample State](https://github.com/rayoowoo/facepages/wiki/Sample-State)
 
-Front-end Routes and Components
+[Front-end Routes and Components]
 
 Back-end Routes
