@@ -15,7 +15,7 @@ _(August 1, 2 days)_
 * Users have the ability to edit the content on their profile page, by updating their information in the database. 
 * Users are able to post text, photos/videos, or tag friends from the top of the profile page, that posts onto their profile directly (known as the timeline). 
 * Profiles have a bio aside listing some important details, such as current city and workplace. 
-* Profiles display some photos that the user has uploaded, and a link for all their photos. There should also be a way to upload photo albums here (_implemented later_).  
+* Profiles display some photos that the user has uploaded, and a link for all their photos. There should also be a way to upload photo albums here (_users-added photos and videos may not be implemented_).  
 * Profiles display a list of recently added friends, and have a link for all their friends. 
 
 ### Friending 
