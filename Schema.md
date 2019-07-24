@@ -9,8 +9,8 @@
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
 | location_id     | integer   |                           |
-| workplace_id    | integer   | not null, indexed         |
-| education_id    | string    | not null, indexed         |
+| workplace_id    | integer   | indexed                   |
+| education_id    | string    | indexed                   |
 | birth_date      | string    |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
