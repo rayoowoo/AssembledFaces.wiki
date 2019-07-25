@@ -34,7 +34,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * add_index to user_id, unique: true
-* this is for both the profile picture and the cover picture. A user can have only one of each for now. If there's time, a user can have multiple, and photos can have albums. users will have albums, and albums will have pictures. 
+* this is for both the profile picture and the cover picture. 
 
 ## `workplaces`
 
