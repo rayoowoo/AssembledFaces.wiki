@@ -16,7 +16,8 @@
         birth_date = null,
         authored_post_ids = [1, 2],
         liked_post_ids = [2, 3],
-        liked_comment_ids = [1]
+        liked_comment_ids = [1],
+        friend_ids = [1]
       },
       2: {
         id: 2,
@@ -32,7 +33,8 @@
         birth_date = "2010-10-18",
         authored_post_ids = [3, 4],
         liked_post_ids = [1, 4],
-        liked_comment_ids = [2]
+        liked_comment_ids = [2],
+        friend_ids = [2]
       },
     },
     photos: {
