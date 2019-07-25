@@ -9,11 +9,14 @@
         last_name: "Woo",
         gender: "male",
         profile_pic_id: 1,
-        cover_pic_id: null,
+        cover_pic_id: 3,
         location_id: 1,
-        workplace_id: null,
+        workplace_id: 1,
         education_id: 1,
-        birth_date = null
+        birth_date = null,
+        authored_post_ids = [1, 2],
+        liked_post_ids = [2, 3],
+        liked_comment_ids = [1]
       },
       2: {
         id: 2,
@@ -26,7 +29,10 @@
         location_id: 2,
         workplace_id: 2,
         education_id: 2,
-        birth_date = "2010-10-18"
+        birth_date = "2010-10-18",
+        authored_post_ids = [3, 4],
+        liked_post_ids = [1, 4],
+        liked_comment_ids = [2]
       },
     },
     photos: {
