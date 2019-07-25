@@ -52,3 +52,9 @@ _(August 8, 1 day)_
 
 ### Production README 
 _(August 9, 0.5 days)_
+
+### OTHER BONUSES:
+* Groups
+* Instant Messaging
+* A user can have only one profile picture and one cover picture for now. If there's time, a user can have multiple, and photos can have albums.
+* Users will have albums, and albums will have pictures. 
