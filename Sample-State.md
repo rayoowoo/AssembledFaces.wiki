@@ -9,9 +9,9 @@
         last_name: "Woo",
         gender: "male",
         profile_pic_id: 1,
-        cover_pic_id: 3,
+        cover_pic_id: null,
         location_id: 1,
-        workplace_id: 1,
+        workplace_id: null,
         education_id: 1,
         birth_date = null
       },
