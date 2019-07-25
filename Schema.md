@@ -26,6 +26,16 @@
 * `workplace_id` refers to `workplaces`
 * `education_id` refers to `educations`
 
+## `photos`
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| url             | string    | not null                  |
+| user_id         | integer   | not null, indexed         |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+* add_index to user_id, unique: true
+
 ## `workplaces`
 
 | column name     | data type | details                   |
