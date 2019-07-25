@@ -108,8 +108,8 @@
     },
     errors: {
         login: ["invalid username / password"],
-            signup: ["username already taken"],
-                posts: ["post body cannot be empty"]
+        signup: ["username already taken"],
+        posts: ["post body cannot be empty"]
     },
     session: {
     }
