@@ -9,8 +9,8 @@
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
 | gender          | string    |                           |
-| profile_pic_url | string    |                           |
-| cover_pic_url   | string    |                           |
+| profile_pic_id  | integer   | indexed                   |
+| cover_pic_id    | integer   | indexed                   |
 | location_id     | integer   | indexed                   |
 | workplace_id    | integer   | indexed                   |
 | education_id    | string    | indexed                   |
@@ -22,9 +22,12 @@
 * add_index to `location_id`
 * add_index to `workplace_id`
 * add_index to `education_id`
+* add_index to `profile_pic_id`
+* add_index to `cover_pic_id`
 * `location_id` refers to `locations`
 * `workplace_id` refers to `workplaces`
 * `education_id` refers to `educations`
+* `profile_pic_id` and `cover_pic_id` refer to `photos`
 
 ## `photos`
 | column name     | data type | details                   |
