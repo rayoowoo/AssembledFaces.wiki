@@ -6,13 +6,13 @@
 
 ### users
 
-* `POST /users` `UsersController#create` - a user signs up and creates an account in the database. returns the user's information. 
+* `POST api/users` `UsersController#create` - a user signs up and creates an account in the database. returns the user's information. 
 * `GET /api/user/:user_id` `UsersController#show` - returns the user's profile information, such as first and last names, birth date, profile picture url, photos. mostly for the profile page. 
 * `GET /api/users` `UsersController#index` - returns a list of all the users, ideally for a search, also for some pages
 
 ### session
-* `POST /session` `SessionsController#create`- user log in
-* `DELETE /session` `SessionsController#destroy`- user logs out
+* `POST api/session` `SessionsController#create`- user log in
+* `DELETE api/session` `SessionsController#destroy`- user logs out
 
 ### photos
 _this depends on what external image hosting API ends up being used_
