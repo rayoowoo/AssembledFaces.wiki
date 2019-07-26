@@ -17,9 +17,16 @@
     * `NewsFeed` if logged in
         * `NewsFeedSideNav`
         * `NewsFeedMain`
-            * `PostForm`
-            * `PostIndex`
-        * `NewsFeedBar`
+          * `PostForm`
+          * `PostIndex`
+            * `PostItem`
+              * `PostContent`
+              * `PostMenu`
+              * `CommentsIndex`
+                * `CommentItem`
+                * `CommentMenu`
+              * `CommentForm`
+    * `NewsFeedRightBar`
 
 ### `/user/:userId`
     * `Profile`
@@ -65,7 +72,7 @@
    * `PhotosForm`
 
 ### `/users/:user_id/posts/post_id`
-  * `Post`
+  * `PostItem`
     * `PostContent`
     * `PostMenu`
     * `CommentsIndex`
