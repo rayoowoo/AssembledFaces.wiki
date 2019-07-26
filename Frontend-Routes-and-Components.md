@@ -32,8 +32,17 @@
                 * `ProfileFriendsIndex`
                     * `ProfileFriendsItems`
         * `ProfileMain`
-            * `PostForm`
-            * `PostIndex`
+            * `Timeline`
+              * `PostForm`
+              * `PostIndex`
+            * `UserInformation`
+              * `UserInformationSideNav`
+              * `UserInformationMain`
+              * `FriendsIndex`
+              * `PhotosIndex`
+            * `FriendsIndex`
+            * `PhotosIndex`
+
 * `/settings`
     * `SettingsSideNav`
     * `SettingsMain`
