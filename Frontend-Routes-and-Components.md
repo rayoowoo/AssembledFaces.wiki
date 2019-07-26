@@ -1,13 +1,13 @@
-### Component Hierachy
+## Component Hierachy
 * `Root`
     * `App`
         * `NavBar`
         * _main components_
         * `Footer`
 
-### Routes for Main Components
+## Routes for Main Components
 
-* `/`
+### `/`
     * `SessionForm` if not logged in
     * `NewsFeed` if logged in
         * `NewsFeedSideNav`
@@ -15,7 +15,8 @@
             * `PostForm`
             * `PostIndex`
         * `NewsFeedBar`
-* `/user/:userId`
+
+### `/user/:userId`
     * `Profile`
         * `CoverPicture`
         * `ProfilePicture`
@@ -35,18 +36,23 @@
             * `Timeline`
               * `PostForm`
               * `PostIndex`
-* `/users/:user_id/about`
+
+### `/users/:user_id/about`
    * `UserInformation`
      * `UserInformationSideNav`
      * `UserInformationMain`
    * `FriendsIndex`
    * `PhotosIndex`
-* `/users/:user_id/friends`
+### `/users/:user_id/friends`
    * `FriendsIndex`
-* `/users/:user_id/photos`
+### `/users/:user_id/photos`
    * `PhotosIndex`
-* `/users/:user_id/posts/post_id`
+### `/users/:user_id/posts/post_id`
   * `PostContent`
+
+### `/users/:user_id/friends/requests`
+  * `FriendRequestsIndex`
+    * `FriendRequestsIndexItem`
 
 * `/settings`
     * `SettingsSideNav`
