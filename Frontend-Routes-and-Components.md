@@ -2,7 +2,7 @@
 * `Root`
     * `App`
         * `NavBar`
-        _main components_
+        * _main components_
         * `Footer*
 
 ### Routes for Main Components
