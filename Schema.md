@@ -122,6 +122,19 @@
 * `comment_liker_id` refers to `users`
 * `comment_id` refers to `posts`
 
+## `friend_requests`
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| requester_id    | integer   | not null, indexed |
+| requested_friend_id  | integer | not null, indexed |
+* add_index to `requester_id`
+* add_index to `requested_friend_id`
+* add_index to `[requester_id, requested_friend_id], unique: true`
+* `requester_id` refers to `users`
+* `requested_friend_id` refers to `users`
+(for pending friend requests)
+
 
 ## `friendships`
 
@@ -135,3 +148,4 @@
 * add_index to `[requester_id, requested_friend_id], unique: true`
 * `requester_id` refers to `users`
 * `requested_friend_id` refers to `users`
+(for accepted friend requests)
