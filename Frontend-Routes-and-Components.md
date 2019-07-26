@@ -1,1 +1,40 @@
-## Front-end Routes and Components
+### Component Hierachy
+* `Root`
+    * `App`
+        * `NavBar`
+        _main components_
+        * `Footer*
+
+### Routes for Main Components
+
+* /
+    * `SessionForm` if not logged in
+    * `NewsFeed` if logged in
+        * `NewsFeedSideNav`
+        * `NewsFeedMain`
+            * `PostForm`
+            * `PostIndex`
+        * `NewsFeedBar`
+* /user/:userId
+    * `Profile`
+        * `CoverPicture`
+        * `ProfilePicture`
+        * `ProfileNav`
+            * `ProfileNavItem`
+        * `ProfileSideBar`
+            * `ProfileIntro`
+                * `ProfileIntroBio`
+                * `ProfileIntroInformation`
+            * `ProfilePhotos`
+                * `ProfilePhotosIndex`
+                    * `ProfilePhotosIndexItem`
+            * `ProfileFriends`
+                * `ProfileFriendsIndex`
+                    * `ProfileFriendsItems`
+        * `ProfileMain`
+            * `PostForm`
+            * `PostIndex`
+* /settings
+    * `SettingsSideNav`
+    * `SettingsMain`
+        * `SettingsMainItem`
