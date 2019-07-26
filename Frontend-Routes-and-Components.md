@@ -32,11 +32,12 @@
                     * `ProfilePhotoIndexItem`
             * `ProfileFriends`
                 * `ProfileFriendIndex`
-                    * `ProfileFriendItems`
+                    * `ProfileFriendItem`
         * `ProfileMain`
-            * `Timeline`
-              * `PostForm`
-              * `PostIndex`
+            * `ProfileTimeline`
+              * `ProfilePostForm`
+              * `ProfilePostIndex`
+                * `ProfilePostItem`
 
 ### `/users/:user_id/about`
   * `About`
