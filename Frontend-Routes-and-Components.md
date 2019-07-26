@@ -2,8 +2,13 @@
 * `Root`
     * `App`
         * `NavBar`
+          * `NavLogo`
+          * `NavSearch`
+          * `NavOptions`
         * _main components_
         * `Footer`
+          * `Languages`
+          * `FooterContent`
 
 ## Routes for Main Components
 
@@ -50,8 +55,9 @@
     * `AboutPhotoIndex`
 
 ### `/users/:user_id/friends`
-   * `FriendIndex`
-     * `FriendItem`
+  * `FriendSearch`
+  * `FriendIndex`
+    * `FriendItem`
 
 ### `/users/:user_id/photos`
    * `PhotoIndex`
