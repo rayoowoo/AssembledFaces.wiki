@@ -123,6 +123,8 @@
 * `comment_id` refers to `posts`
 
 ## `friend_requests`
+_for pending friend requests_
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -137,6 +139,7 @@
 
 
 ## `friendships`
+_for accepted friend requests_
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -148,4 +151,3 @@
 * add_index to `[requester_id, requested_friend_id], unique: true`
 * `requester_id` refers to `users`
 * `requested_friend_id` refers to `users`
-(for accepted friend requests)
