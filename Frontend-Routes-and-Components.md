@@ -18,8 +18,9 @@
 
 ### `/user/:userId`
     * `Profile`
-        * `CoverPicture`
-        * `ProfilePicture`
+        * `ProfilePictureArea`
+          * `CoverPicture`
+          * `ProfilePicture`
         * `ProfileNav`
             * `ProfileNavItem`
         * `ProfileSideBar`
