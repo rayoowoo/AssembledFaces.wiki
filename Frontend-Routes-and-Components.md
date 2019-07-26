@@ -43,10 +43,13 @@
      * `UserInformationMain`
    * `FriendsIndex`
    * `PhotosIndex`
+
 ### `/users/:user_id/friends`
    * `FriendsIndex`
+
 ### `/users/:user_id/photos`
    * `PhotosIndex`
+
 ### `/users/:user_id/posts/post_id`
   * `PostContent`
 
@@ -54,7 +57,7 @@
   * `FriendRequestsIndex`
     * `FriendRequestsIndexItem`
 
-* `/settings`
+### `/settings`
     * `SettingsSideNav`
     * `SettingsMain`
         * `SettingsMainItem`
