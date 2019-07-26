@@ -20,7 +20,9 @@
     * `Profile`
         * `ProfilePictureArea`
           * `CoverPicture`
+             * `CoverPictureForm`
           * `ProfilePicture`
+             * `ProfilePictureForm`
         * `ProfileNav`
             * `ProfileNavItem`
         * `ProfileSideBar`
