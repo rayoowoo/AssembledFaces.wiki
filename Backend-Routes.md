@@ -32,19 +32,19 @@ _this depends on what external image hosting API ends up being used_
 * `PATCH /api/comments/:comment_id` `CommentsController#update` - updates a comment and returns the updated comment information
 * `DELETE /api/comments/:comment_id` `CommentsController#destroy` - deletes a comment from the database, along with any sub-comments or likes on the comment
 
-Note: comments does not have a `GET` route for an index because we will have the comments be rendered in `api/posts/show.json.jbuilder` view. 
+_NOTE: comments does not have a `GET` route for an index because we will have the comments be rendered in `api/posts/show.json.jbuilder` view._
 
 ### workplaces
 * `POST /api/workplaces` `WorkplacesController#create` create a workplace and return the workplace information
 
-NOTE: will be expanded if this can become a group
+_NOTE: will be expanded if this can become a group_
 
 ### educations
 * `POST /api/educations` `EducationsController#create` create a education and return the education information
 
-NOTE: will be expanded if this can become a group
+_NOTE: will be expanded if this can become a group_
 
 ### locations
 * `POST /api/locations` `LocationsController#create` create a location and return the location information
 
-NOTE: will be expanded if this can become a group
+_NOTE: will be expanded if this can become a group_
