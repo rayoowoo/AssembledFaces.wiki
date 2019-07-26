@@ -42,6 +42,8 @@
               * `PhotosIndex`
             * `FriendsIndex`
             * `PhotosIndex`
+* `/users/:user_id/posts/post_id`
+  * `PostContent`
 
 * `/settings`
     * `SettingsSideNav`
