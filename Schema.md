@@ -12,6 +12,7 @@
 | location_id     | integer   | indexed                   |
 | workplace_id    | integer   | indexed                   |
 | education_id    | string    | indexed                   |
+| bio             | text      |                           |
 | birth_date      | datetime  |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
