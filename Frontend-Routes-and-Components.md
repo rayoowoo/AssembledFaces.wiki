@@ -71,6 +71,10 @@
   * `FriendRequestsIndex`
     * `FriendRequestsIndexItem`
 
+### `/users/:user_id/notifications`
+  * `NotificationIndex`
+    * `NotificationItem`
+
 ### `/settings`
   * `Settings`
     * `SettingsSideNav`
