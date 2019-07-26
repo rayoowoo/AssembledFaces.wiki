@@ -7,6 +7,6 @@ This is the wiki for Facepages, a Facebook clone.
 
 [Sample State](https://github.com/rayoowoo/facepages/wiki/Sample-State)
 
-[Front-end Routes and Components](https://github.com/rayoowoo/facepages/wiki/Frontend-Routes-and-Components)
+[Frontend Routes and Components](https://github.com/rayoowoo/facepages/wiki/Frontend-Routes-and-Components)
 
-[Back-end Routes](https://github.com/rayoowoo/facepages/wiki/Backend-Routes)
+[Backend Routes](https://github.com/rayoowoo/facepages/wiki/Backend-Routes)
