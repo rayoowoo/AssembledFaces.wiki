@@ -7,7 +7,7 @@
 
 ### Routes for Main Components
 
-* /
+* `/`
     * `SessionForm` if not logged in
     * `NewsFeed` if logged in
         * `NewsFeedSideNav`
@@ -15,7 +15,7 @@
             * `PostForm`
             * `PostIndex`
         * `NewsFeedBar`
-* /user/:userId
+* `/user/:userId`
     * `Profile`
         * `CoverPicture`
         * `ProfilePicture`
@@ -34,7 +34,7 @@
         * `ProfileMain`
             * `PostForm`
             * `PostIndex`
-* /settings
+* `/settings`
     * `SettingsSideNav`
     * `SettingsMain`
         * `SettingsMainItem`
