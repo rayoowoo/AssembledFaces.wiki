@@ -35,7 +35,6 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * add_index to user_id, unique: true
-* this is for both the profile picture and the cover picture. 
 
 ## `workplaces`
 
