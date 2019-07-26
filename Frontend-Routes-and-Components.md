@@ -27,11 +27,11 @@
                 * `ProfileIntroBio`
                 * `ProfileIntroInformation`
             * `ProfilePhotos`
-                * `ProfilePhotosIndex`
-                    * `ProfilePhotosIndexItem`
+                * `ProfilePhotoIndex`
+                    * `ProfilePhotoIndexItem`
             * `ProfileFriends`
-                * `ProfileFriendsIndex`
-                    * `ProfileFriendsItems`
+                * `ProfileFriendIndex`
+                    * `ProfileFriendItems`
         * `ProfileMain`
             * `Timeline`
               * `PostForm`
@@ -42,17 +42,26 @@
     * `UserInformation`
       * `UserInformationSideNav`
       * `UserInformationMain`
-    * `FriendsIndex`
-    * `PhotosIndex`
+    * `AboutFriendIndex`
+    * `AboutPhotoIndex`
 
 ### `/users/:user_id/friends`
-   * `FriendsIndex`
+   * `FriendIndex`
+     * `FriendItem`
 
 ### `/users/:user_id/photos`
-   * `PhotosIndex`
+   * `PhotoIndex`
+     * `PhotoItem`
+   * `PhotosForm`
 
 ### `/users/:user_id/posts/post_id`
-  * `PostContent`
+  * `Post`
+    * `PostContent`
+    * `PostMenu`
+    * `CommentsIndex`
+      * `CommentItem`
+        * `CommentMenu`
+    * `CommentForm`
 
 ### `/users/:user_id/friends/requests`
   * `FriendRequestsIndex`
@@ -63,3 +72,4 @@
     * `SettingsSideNav`
     * `SettingsMain`
         * `SettingsMainItem`
+        * `SettingsForm`
