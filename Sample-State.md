@@ -13,11 +13,13 @@
         location_id: 1,
         workplace_id: 1,
         education_id: 1,
+        bio: "Hi I am Rayoo",
         birth_date = null,
         authored_post_ids = [1, 2],
         liked_post_ids = [2, 3],
         liked_comment_ids = [1],
-        friend_ids = [1]
+        friend_request_ids = [3, 4]
+        friend_ids = [2]
       },
       2: {
         id: 2,
@@ -30,11 +32,13 @@
         location_id: 2,
         workplace_id: 2,
         education_id: 2,
+        bio: null,
         birth_date = "2010-10-18",
         authored_post_ids = [3, 4],
         liked_post_ids = [1, 4],
         liked_comment_ids = [2],
-        friend_ids = [2]
+        friend_request_ids = [],
+        friend_ids = [1]
       },
     },
     photos: {
