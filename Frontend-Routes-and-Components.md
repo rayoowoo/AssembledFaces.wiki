@@ -71,7 +71,7 @@
   * `FriendRequestsIndex`
     * `FriendRequestsIndexItem`
 
-### `/users/notifications`
+### `/notifications`
   * `NotificationIndex`
     * `NotificationItem`
 
