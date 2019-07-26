@@ -124,6 +124,12 @@
     posts: ["post body cannot be empty"]
   },
   session: {
+    currentUser: {
+      id: 1,
+      email: "testing@gmail.com",
+      first_name: "Rayoo",
+      last_name: "Woo"
+    }
   }
 }
 ~~~~
