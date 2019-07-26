@@ -38,11 +38,12 @@
               * `PostIndex`
 
 ### `/users/:user_id/about`
-   * `UserInformation`
-     * `UserInformationSideNav`
-     * `UserInformationMain`
-   * `FriendsIndex`
-   * `PhotosIndex`
+  * `About`
+    * `UserInformation`
+      * `UserInformationSideNav`
+      * `UserInformationMain`
+    * `FriendsIndex`
+    * `PhotosIndex`
 
 ### `/users/:user_id/friends`
    * `FriendsIndex`
@@ -58,6 +59,7 @@
     * `FriendRequestsIndexItem`
 
 ### `/settings`
+  * `Settings`
     * `SettingsSideNav`
     * `SettingsMain`
         * `SettingsMainItem`
