@@ -11,7 +11,7 @@
 | gender          | string    |                           |
 | location_id     | integer   | indexed                   |
 | workplace_id    | integer   | indexed                   |
-| education_id    | string    | indexed                   |
+| education_id    | integer   | indexed                   |
 | bio             | text      |                           |
 | birth_date      | datetime  |                           |
 | created_at      | datetime  | not null                  |
