@@ -38,10 +38,10 @@
          * `ProfileFriends`
            * `ProfileFriendIndex`
              * `ProfileFriendItem`
-    * `ProfileTimeline`
-      * `ProfilePostForm`
-      * `ProfilePostIndex`
-        * `ProfilePostItem`
+     * `ProfileTimeline`
+       * `ProfilePostForm`
+       * `ProfilePostIndex`
+         * `ProfilePostItem`
 
 ### BONUS
 ### `/`
