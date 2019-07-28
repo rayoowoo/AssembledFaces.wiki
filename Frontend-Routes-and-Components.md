@@ -2,13 +2,8 @@
 * `Root`
     * `App`
         * `NavBar`
-          * `NavLogo`
           * `NavSearch`
-          * `NavOptions`
         * _main components_
-        * `Footer`
-          * `Languages`
-          * `FooterContent`
 
 ## Routes for Main Components
 
@@ -26,32 +21,33 @@
                 * `CommentItem`
                 * `CommentMenu`
               * `CommentForm`
-    * `NewsFeedRightBar`
 
 ### `/user/:userId`
     * `Profile`
-        * `ProfilePictureArea`
-          * `CoverPicture`
-             * `CoverPictureForm`
-          * `ProfilePicture`
-             * `ProfilePictureForm`
-        * `ProfileNav`
-            * `ProfileNavItem`
-        * `ProfileSideBar`
-            * `ProfileIntro`
-                * `ProfileIntroBio`
-                * `ProfileIntroInformation`
+      * `ProfilePictureArea`
+        * `CoverPicture`
+          * `CoverPictureForm`
+        * `ProfilePicture`
+          * `ProfilePictureForm`
+      * `ProfileNav`
+        * `ProfileNavItem`
+      * `ProfileSideBar`
+        * `ProfileIntro`
+          * `ProfileIntroBio`
+            * `ProfileIntroInformation`
+          * `ProfileFriends`
+            * `ProfileFriendIndex`
+              * `ProfileFriendItem`
+      * `ProfileTimeline`
+        * `ProfilePostForm`
+        * `ProfilePostIndex`
+          * `ProfilePostItem`
+
+## BONUS
+### `/`
             * `ProfilePhotos`
                 * `ProfilePhotoIndex`
                     * `ProfilePhotoIndexItem`
-            * `ProfileFriends`
-                * `ProfileFriendIndex`
-                    * `ProfileFriendItem`
-        * `ProfileMain`
-            * `ProfileTimeline`
-              * `ProfilePostForm`
-              * `ProfilePostIndex`
-                * `ProfilePostItem`
 
 ### `/users/:user_id/about`
   * `About`
