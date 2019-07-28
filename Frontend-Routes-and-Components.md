@@ -43,7 +43,8 @@
        * `ProfilePostIndex`
          * `ProfilePostItem`
 
-### BONUS
+## BONUS
+
 ### `/`
   * `Profile`
     * `ProfileSideBar`
