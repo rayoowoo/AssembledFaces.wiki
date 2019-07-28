@@ -21,6 +21,7 @@
               * `CommentItem`
               * `CommentMenu`
             * `CommentForm`
+
 ### `/user/:userId`
    * `Profile`
     * `ProfilePictureArea`
@@ -41,6 +42,7 @@
       * `ProfilePostForm`
       * `ProfilePostIndex`
         * `ProfilePostItem`
+
 ### BONUS
 ### `/`
           * `ProfilePhotos`
