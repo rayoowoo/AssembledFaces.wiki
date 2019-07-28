@@ -29,6 +29,7 @@
         * `CoverPictureForm`
       * `ProfilePicture`
         * `ProfilePictureForm`
+
     * `ProfileNav`
       * `ProfileNavItem`
     * `ProfileSideBar`
