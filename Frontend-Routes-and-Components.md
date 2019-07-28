@@ -8,48 +8,44 @@
 ## Routes for Main Components
 
 ### `/`
-
-    * `SessionForm` if not logged in
-    * `NewsFeed` if logged in
-        * `NewsFeedSideNav`
-        * `NewsFeedMain`
-          * `PostForm`
-          * `PostIndex`
-            * `PostItem`
-              * `PostContent`
-              * `PostMenu`
-              * `CommentsIndex`
-                * `CommentItem`
-                * `CommentMenu`
-              * `CommentForm`
-
+  * `SessionForm` if not logged in
+  * `NewsFeed` if logged in
+      * `NewsFeedSideNav`
+      * `NewsFeedMain`
+        * `PostForm`
+        * `PostIndex`
+          * `PostItem`
+            * `PostContent`
+            * `PostMenu`
+            * `CommentsIndex`
+              * `CommentItem`
+              * `CommentMenu`
+            * `CommentForm`
 ### `/user/:userId`
-
-    * `Profile`
-      * `ProfilePictureArea`
-        * `CoverPicture`
-          * `CoverPictureForm`
-        * `ProfilePicture`
-          * `ProfilePictureForm`
-      * `ProfileNav`
-        * `ProfileNavItem`
-      * `ProfileSideBar`
-        * `ProfileIntro`
-          * `ProfileIntroBio`
-            * `ProfileIntroInformation`
-          * `ProfileFriends`
-            * `ProfileFriendIndex`
-              * `ProfileFriendItem`
-      * `ProfileTimeline`
-        * `ProfilePostForm`
-        * `ProfilePostIndex`
-          * `ProfilePostItem`
-
-## BONUS
+   * `Profile`
+    * `ProfilePictureArea`
+      * `CoverPicture`
+        * `CoverPictureForm`
+      * `ProfilePicture`
+        * `ProfilePictureForm`
+    * `ProfileNav`
+      * `ProfileNavItem`
+    * `ProfileSideBar`
+      * `ProfileIntro`
+        * `ProfileIntroBio`
+          * `ProfileIntroInformation`
+        * `ProfileFriends`
+          * `ProfileFriendIndex`
+            * `ProfileFriendItem`
+    * `ProfileTimeline`
+      * `ProfilePostForm`
+      * `ProfilePostIndex`
+        * `ProfilePostItem`
+### BONUS
 ### `/`
-            * `ProfilePhotos`
-                * `ProfilePhotoIndex`
-                    * `ProfilePhotoIndexItem`
+          * `ProfilePhotos`
+              * `ProfilePhotoIndex`
+                  * `ProfilePhotoIndexItem`
 
 ### `/users/:user_id/about`
   * `About`
