@@ -45,9 +45,11 @@
 
 ### BONUS
 ### `/`
-          * `ProfilePhotos`
-              * `ProfilePhotoIndex`
-                  * `ProfilePhotoIndexItem`
+  * `Profile`
+    * `ProfileSideBar`
+      * `ProfilePhotos`
+        * `ProfilePhotoIndex`
+          * `ProfilePhotoIndexItem`
 
 ### `/users/:user_id/about`
   * `About`
