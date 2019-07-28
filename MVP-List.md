@@ -1,4 +1,4 @@
-Facepages, a Facebook clone, is a social media platform that allows users to connect with friends, post statuses, share photos and videos, join social groups with other users, and chat with other users. Posted statuses, shared photos and videos, group memberships can be commented on, liked, or shared by other users. In addition, users can tag their friends in the photos that they or their friends upload. 
+AssembledFaces, a Facebook clone, is a social media platform that allows users to connect with friends, post statuses, share photos and videos, join social groups with other users, and chat with other users. Posted statuses, shared photos and videos, group memberships can be commented on, liked, or shared by other users. In addition, users can tag their friends in the photos that they or their friends upload. 
 
 ### Hosting on Heroku 
 _(July 30, 1 day)_
@@ -19,7 +19,7 @@ _(August 1, 2 days)_
 * Profiles display a list of recently added friends, and have a link for all their friends. 
 
 ### Friending 
-_(August 3, 1 day)_
+_(August 3, 2 day)_
 * Users can establish a friendship with another user via a friend request, which the requested user must accept. 
 * Friended users can view one another's timelines, and also can tag one another in timeline posts. 
 * Users have the option of unfriending another user without the other user's permission.
@@ -27,31 +27,29 @@ _(August 3, 1 day)_
 * A whole page is dedicated to friend requests, both sent and received.
 
 ### Comments/posting on each others' timelines 
-_(August 4, 2 days)_
+_(August 5, 2 days)_
 * Users can post on a friend's timeline, but not a user who is not a friend. Users can post text or photos/videos.
 * Users can comment on posts on their own timelines, or on a friend's timelines. 
 * Users will be notified when a friend has commented on a post they made.
 
 ### News Feed 
-_(August 6, 1 day)_
+_(August 7, 2 day)_
 * The news feed is the landing page upon logging in or signing up for the first time. 
 * The news feed contain posts of text or photos/videos made by the user or the user's friends.
 * Users can post additional text or photos/videos directly at the top of the news feed.
 * Users can comment on any post on the news feed. 
 
+### Production README 
+_(August 9, 0.5 days)_
+
 ### BONUS: Notifications 
-_(August 7, 1 day)_
 * Notifications should be a dropdown on the navbar. 
 * All notifications are collected into one dropdown; these include friend requests, friend acceptances, friends posting on the user's timeline, friends commenting on the user's posts, and any likes. 
 * Notifications are considered "read" when the dropdown is opened.
 
 ### BONUS: Likes, Comments on a comment
-_(August 8, 1 day)_
 * Users can like any post made by the user or the user's friends. 
 * Users can comment on any comment made by the user or the user's friends.
-
-### Production README 
-_(August 9, 0.5 days)_
 
 ### OTHER BONUSES:
 * Groups
