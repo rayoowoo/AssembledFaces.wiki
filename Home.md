@@ -1,5 +1,5 @@
 This is the wiki for AssembledFaces, a Marvel-themed Facebook clone. 
-# Facepages Design Documents
+# AssembledFaces Design Documents
 
 [MVP List](https://github.com/rayoowoo/facepages/wiki/MVP-List)
 
