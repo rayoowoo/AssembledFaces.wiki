@@ -29,15 +29,15 @@
          * `CoverPictureForm`
        * `ProfilePicture`
          * `ProfilePictureForm` 
-    * `ProfileNav`
-      * `ProfileNavItem`
-    * `ProfileSideBar`
-      * `ProfileIntro`
-        * `ProfileIntroBio`
-          * `ProfileIntroInformation`
-        * `ProfileFriends`
-          * `ProfileFriendIndex`
-            * `ProfileFriendItem`
+     * `ProfileNav`
+       * `ProfileNavItem`
+     * `ProfileSideBar`
+       * `ProfileIntro`
+         * `ProfileIntroBio`
+           * `ProfileIntroInformation`
+         * `ProfileFriends`
+           * `ProfileFriendIndex`
+             * `ProfileFriendItem`
     * `ProfileTimeline`
       * `ProfilePostForm`
       * `ProfilePostIndex`
