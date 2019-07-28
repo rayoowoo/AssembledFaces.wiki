@@ -24,11 +24,11 @@
 
 ### `/user/:userId`
    * `Profile`
-    * `ProfilePictureArea`
-      * `CoverPicture`
-        * `CoverPictureForm`
-      * `ProfilePicture`
-        * `ProfilePictureForm` 
+     * `ProfilePictureArea`
+       * `CoverPicture`
+         * `CoverPictureForm`
+       * `ProfilePicture`
+         * `ProfilePictureForm` 
     * `ProfileNav`
       * `ProfileNavItem`
     * `ProfileSideBar`
