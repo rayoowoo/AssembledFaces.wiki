@@ -8,6 +8,7 @@
 ## Routes for Main Components
 
 ### `/`
+
     * `SessionForm` if not logged in
     * `NewsFeed` if logged in
         * `NewsFeedSideNav`
@@ -23,6 +24,7 @@
               * `CommentForm`
 
 ### `/user/:userId`
+
     * `Profile`
       * `ProfilePictureArea`
         * `CoverPicture`
