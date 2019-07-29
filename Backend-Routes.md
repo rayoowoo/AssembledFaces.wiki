@@ -17,7 +17,7 @@
 
 ### posts
 * `GET /api/users/:user_id/posts` `PostsController#index` - returns all the posts that are made to a user's timeline, the comments on the post, the comments on the comments, and all the likes on the post or any of the comments
-* `GET /api/posts` `PostsController#index - returns all the posts made to the current user's timeline, or made to any of the user's friends' timelines. This is the news feed.
+* `GET /api/posts` `PostsController#index` - returns all the posts made to the current user's timeline, or made to any of the user's friends' timelines. This is the news feed.
 * `GET /api/users/:user_id/posts/:post_id` `PostsController#show` - returns a single post along with the comments and the likes for when a post is too long, and is shown on one page (will popup on page). 
 * `POST /api/users/:user_id/posts` `PostsController#create` - creates a post and returns the post information
 * `PATCH /api/posts/:post_id` `PostsController#update` - updates a post and returns the updated post information
