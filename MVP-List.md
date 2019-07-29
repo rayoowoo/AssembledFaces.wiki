@@ -8,6 +8,7 @@ _(July 31, 1 day)_
 * Users can sign up with an email and a password, sign in with a valid email and password, as well as sign out when already logged in. 
 * Users can use a demo login and password to explore the website using a demo account. 
 * Users should not be able to view any pages or perform any actions without being logged. 
+
 **** AWS
 
 ### Profiles 
