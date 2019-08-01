@@ -8,7 +8,7 @@
 | session_token   | string    | not null, indexed, unique |
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
-| gender          | string    |                           |
+| gender          | string    | not null                  |
 | location        | string    |                           |
 | workplace       | string    |                           |
 | education       | string    |                           |
