@@ -47,6 +47,7 @@
 | author_id         | integer | not null, indexed |
 | post_id           | integer | not null, indexed |
 | parent_comment_id | integer | optional, indexed |
+| media_url       | string    |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * add_index to `author_id`
