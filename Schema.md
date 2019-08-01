@@ -35,7 +35,7 @@
 * add_index to `user_id`
 * `author_id` refers to `users` (who authored this post)
 * `user_id` refers to `users` (to whom the post belongs)
-* posts should have either a `body` or a `media_url` or both.
+* posts will just be validated on the front-end for whether or not it needs a body (depending on if it has a picture)
 
 ## `comments`
 
