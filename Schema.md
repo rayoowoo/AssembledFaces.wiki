@@ -36,7 +36,7 @@
 * add_index to `user_id`
 * `author_id` refers to `users` (who authored this post)
 * `user_id` refers to `users` (to whom the post belongs)
-* `text` refers to whether or not the post is of text (true)  or if it's photo/video (false). If it is not text, the `body` will contain a URL instead of a normal post body.
+* posts should have either a `body` or a `media_url` or both.
 
 ## `comments`
 
