@@ -70,6 +70,29 @@
 * `requester_id` refers to `users`
 * `requested_friend_id` refers to `users`
 
+## `likes`
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| user_id | integer | not null, indexed |
+| likeable_id  | integer | not null, indexed |
+| likeable_type | string | not null                     |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+* add_index to `user_id`
+* add_index to `likeable_id`
+
+## `tags`
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| post_id | integer | not null, indexed |
+| user_id  | integer | not null, indexed |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+* add_index to `user_id`
+* add_index to `post_id`
+
 # BONUSES
 ## `workplaces`
 
@@ -97,34 +120,3 @@
 | name            | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-
-## `post_likes`
-
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| post_liker_id | integer | not null, indexed |
-| post_id  | integer | not null, indexed |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
-* add_index to `post_liker_id`
-* add_index to `post_id`
-* add_index to `[post_liker_id, post_id], unique: true`
-* `post_liker_id` refers to `users`
-* post_id `refers` to `posts`
-
-
-## `comment_likes`
-
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| comment_liker_id | integer | not null, indexed |
-| comment_id  | integer | not null, indexed |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
-* add_index to `comment_liker_id`
-* add_index to `comment_id`
-* add_index to `[comment_liker_id, comment_id], unique: true`
-* `comment_liker_id` refers to `users`
-* `comment_id` refers to `posts`
